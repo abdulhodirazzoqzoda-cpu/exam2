@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #F8F9FA;
+    color: #333;
+}
+
+.sarlavha {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logotip {
+    height: 40px;
+}
+
+.matni_logo {
+    font-size: 10px;
+    color: #888;
+    line-height: 1.2;
+}
+
+.ikonkaho {
+    display: flex;
+    gap: 15px;
+}
+
+.ikonkaho img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.ikonkaho img:hover {
+    opacity: 1;
+}
+
+.tamas {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.raqam {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.tugma_sabz {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.tugma_sabz img {
+    width: 16px;
+}
+
+.menu {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    display: flex;
+    gap: 40px;
+    border-bottom: 1px solid #eee;
+}
+
+.menu p {
+    font-size: 14px;
+    color: #666;
+    cursor: pointer;
+}
+
+.menu p.faol {
+    color: #4A59E3;
+    font-weight: 600;
+    border-bottom: 2px solid #4A59E3;
+    padding-bottom: 5px;
+}
+
+.bakhshi_asosi {
+    max-width: 1400px;
+    margin: 60px auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tarafi_chap {
+    max-width: 600px;
+}
+
+.unvoni_kalon {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #222;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.matni_sharh {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+.formai_demo {
+    display: flex;
+    background-color: white;
+    border-radius: 40px;
+    padding: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    max-width: 500px;
+}
+
+.raqami_kod {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 15px;
+    border-right: 1px solid #eee;
+}
+
+.raqami_kod img {
+    width: 20px;
+}
+
+.voridkuni {
+    border: none;
+    outline: none;
+    padding: 15px;
+    flex: 1;
+    font-size: 16px;
+}
+
+.tugma_kabud {
+    background-color: #4A59E3;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.tarafi_rost {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.rasmi_kudakon {
+    max-width: 100%;
+    height: auto;
+}
+
+.bakhshi_afzaliyat {
+    max-width: 1400px;
+    margin: 80px auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.afzaliyat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.afzaliyat img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.afzaliyat p {
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+    line-height: 1.3;
+}
