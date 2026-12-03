@@ -380,7 +380,7 @@ body {
 }
 .bakhshi_panjum {
     background-color: #7967FF;
-    margin: 0;
+    margin: 0 auto;
     padding: 80px 0;
     display: flex;
     justify-content: center;
@@ -641,4 +641,135 @@ body {
     font-size: 15px;
     color: #777;
     line-height: 1.6;
+}
+.bakhshi_nuhum {
+    background-color: #E53935;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 40px;
+    gap: 60px;
+}
+
+.tarafi_chapi_nuhum {
+    flex: 1;
+    max-width: 600px;
+    color: white;
+}
+
+.unvoni_nuhum {
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.rang_zard {
+    color: #F5B041;
+}
+
+.matni_sharh_nuhum {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.formai_nuhum {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.guruhai_voridkuni_nuhum {
+    display: flex;
+    gap: 20px;
+}
+
+.voridkuni_khurd_nuhum {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nomi_maydon_nuhum {
+    font-size: 14px;
+    color: #f0f0f0;
+}
+
+.maydon_nuhum {
+    padding: 15px 20px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.tugma_zard_nuhum {
+    background-color: #F5B041;
+    color: #333;
+    border: none;
+    padding: 18px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.matni_hurdi_nuhum {
+    font-size: 11px;
+    color: #f0f0f0;
+    margin-top: 20px;
+    max-width: 300px;
+    line-height: 1.4;
+}
+
+.tarafi_rosti_tasvir_nuhum {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+.rasmi_dukhtar {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+.poyoni_kalon {
+    background-color: #3F51B5;
+    padding: 30px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.matni_poyoni_kalon {
+    display: flex;
+    gap: 40px;
+}
+
+.matni_poyoni_kalon p {
+    font-size: 13px;
+    color: #c5cae9;
+}
+
+.ikonkaho_poyoni {
+    display: flex;
+    gap: 15px;
+}
+
+.ikonkaho_poyoni img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.ikonkaho_poyoni img:hover {
+    opacity: 1;
 }
