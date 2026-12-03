@@ -6,7 +6,7 @@
 }
 
 body {
-    background-color: #F8F9FA;
+    background-color: #E1DEFC;
     color: #333;
 }
 
@@ -772,4 +772,268 @@ body {
 
 .ikonkaho_poyoni img:hover {
     opacity: 1;
+}
+@media (max-width: 500px) {
+    .sarlavha {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .logos {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ikonkaho {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tamas {
+        flex-direction: column;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .bakhshi_asosi {
+        flex-direction: column-reverse;
+        text-align: center;
+        margin: 30px auto;
+        padding: 0 20px;
+    }
+
+    .unvoni_kalon {
+        font-size: 32px;
+    }
+
+    .matni_sharh {
+        font-size: 16px;
+    }
+
+    .formai_demo {
+        flex-direction: column;
+        border-radius: 20px;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .raqami_kod {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 10px;
+        justify-content: center;
+    }
+
+    .voridkuni {
+        border: 1px solid #eee;
+        border-radius: 30px;
+        text-align: center;
+    }
+
+    .tugma_kabud {
+        width: 100%;
+    }
+
+    .bakhshi_afzaliyat {
+        flex-direction: column;
+        margin: 40px auto;
+        gap: 20px;
+    }
+
+    .afzaliyat {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bakhshi_duyum {
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    .sarlavhai_markazi {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .mundoriҷаи_асосӣ {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .qatori_khurd {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .tarafi_rosti_matn {
+        text-align: center;
+    }
+
+    .bakhshi_suyum {
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    .matni_markazi {
+        margin-bottom: 40px;
+    }
+
+    .qatori_kardho {
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .bakhshi_chorum {
+        flex-direction: column;
+        margin: 50px auto;
+        padding: 0 20px;
+        gap: 30px;
+    }
+
+    .tarafi_chapi_matn {
+        text-align: center;
+    }
+
+    .qatori_ikonka {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .elementi_ikonka {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .bakhshi_panjum {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+
+    .tarafi_chapi_forma {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .unvoni_panjum {
+        font-size: 28px;
+    }
+
+    .guruhai_voridkuni {
+        flex-direction: column;
+    }
+
+    .tugma_sabzi_panjum {
+        width: 100%;
+    }
+
+    .matni_hurdi_poyoni {
+        margin: 20px auto 0 auto;
+    }
+
+    .bakhshi_shashum {
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    .qatori_kardho_shashum {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .kard_shashum {
+        padding: 30px 20px;
+    }
+
+    .bakhshi_haftum {
+        flex-direction: column-reverse;
+        margin: 50px auto;
+        border-radius: 0;
+    }
+
+    .tarafi_rosti_matn {
+        padding: 30px 20px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .unvoni_haftum {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .tarafi_chapi_tasvir {
+        justify-content: center;
+    }
+
+    .bakhshi_hashtum {
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    .qatori_kardho_hashtum {
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 30px;
+    }
+
+    .kard_hashtum {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .bakhshi_nuhum {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 40px;
+    }
+
+    .tarafi_chapi_nuhum {
+        text-align: center;
+    }
+
+    .unvoni_nuhum {
+        font-size: 28px;
+    }
+
+    .guruhai_voridkuni_nuhum {
+        flex-direction: column;
+    }
+
+    .tugma_zard_nuhum {
+        width: 100%;
+    }
+       .matni_hurdi_nuhum {
+        margin: 20px auto 0 auto;
+    }
+
+    .tarafi_rosti_tasvir_nuhum {
+        justify-content: center;
+    }
+
+    .poyoni_kalon {
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .matni_poyoni_kalon {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .ikonkaho_poyoni {
+        justify-content: center;
+    }
 }
