@@ -597,3 +597,48 @@ body {
     cursor: pointer;
     margin-top: 20px;
 }
+.bakhshi_hashtum {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 0 40px;
+}
+
+.qatori_kardho_hashtum {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.kard_hashtum {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.ikonkai_hashtum {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.matni_hashtum {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.unvoni_khurd_hashtum {
+    font-size: 20px;
+    color: #222;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.sharhi_khurd_hashtum {
+    font-size: 15px;
+    color: #777;
+    line-height: 1.6;
+}
